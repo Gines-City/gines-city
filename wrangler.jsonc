@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "gines-city",
   "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "gines.city", "custom_domain": true }],
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
