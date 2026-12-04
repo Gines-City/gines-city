@@ -1,6 +1,6 @@
 # gines.city
 
-Página de entrada de gines.city: qué es y enlaces a Transparencia Ciudadana (transparencia.gines.city).
+Página de entrada de gines.city: qué es y una tarjeta por proyecto (transparencia.gines.city y callejero.gines.city).
 
 Estático, sin compilación: todo está en `public/`.
 

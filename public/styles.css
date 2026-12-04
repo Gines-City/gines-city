@@ -142,3 +142,32 @@ footer {
 @media (max-width: 520px) {
   .feature { flex-direction: column; }
 }
+
+/* ----- one card per project ----- */
+.proyectos { display: grid; gap: 16px; }
+.proyectos .feature { margin: 0; }
+.icono { flex: none; color: var(--accent); }
+.etiqueta {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 6px;
+  padding: 1px 9px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent-strong);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.atajos { list-style: none; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.atajos a {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.atajos a:hover, .atajos a:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
+.nota { color: var(--muted); font-size: 0.92rem; }
+.feature .nota { margin: 0; }

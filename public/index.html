@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>gines.city · Lo que hace el Ayuntamiento de Gines, explicado</title>
-  <meta name="description" content="Herramientas independientes para seguir al Ayuntamiento de Gines: anuncios explicados, ordenanzas artículo por artículo, el Pleno, los contratos y el presupuesto." />
+  <title>gines.city · Proyectos vecinales sobre Gines</title>
+  <meta name="description" content="Proyectos vecinales, independientes y de código abierto sobre Gines (Sevilla): lo que decide el Ayuntamiento, explicado, y el callejero con el origen de cada nombre." />
   <link rel="canonical" href="https://gines.city/" />
   <meta property="og:title" content="gines.city" />
-  <meta property="og:description" content="Lo que hace el Ayuntamiento de Gines, explicado: anuncios, ordenanzas, Pleno, contratos y presupuesto." />
+  <meta property="og:description" content="Proyectos vecinales sobre Gines: lo que decide el Ayuntamiento, explicado, y el callejero con el origen de cada nombre." />
   <meta property="og:url" content="https://gines.city/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://gines.city/logo.png" />
@@ -16,47 +16,60 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"gines.city","url":"https://gines.city/","inLanguage":"es","about":{"@type":"City","name":"Gines","containedInPlace":"Sevilla, España"},"hasPart":{"@type":"WebSite","name":"Transparencia Ciudadana","url":"https://transparencia.gines.city/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"gines.city","url":"https://gines.city/","inLanguage":"es","about":{"@type":"City","name":"Gines","containedInPlace":"Sevilla, España"},"hasPart":[{"@type":"WebSite","name":"Transparencia Ciudadana","url":"https://transparencia.gines.city/"},{"@type":"WebSite","name":"Callejero de Gines","url":"https://callejero.gines.city/"}]}</script>
 </head>
 <body>
   <main class="page">
     <header class="intro">
       <p class="eyebrow">gines.city</p>
-      <h1>Lo que hace el Ayuntamiento de Gines, explicado</h1>
-      <p class="lede">Herramientas independientes para que cualquier vecino pueda seguir lo que publica y decide el Ayuntamiento, sin tener que pelearse con PDFs ni con la sede electrónica.</p>
+      <h1>Gines, con datos abiertos</h1>
+      <p class="lede">Proyectos hechos por vecinos para entender mejor el pueblo: qué decide el Ayuntamiento, por qué cada calle se llama como se llama y lo que vaya saliendo. Todo sale de fuentes públicas y enlaza al original.</p>
     </header>
 
-    <section class="feature" aria-labelledby="tc">
-      <img src="/logo.png" alt="" width="56" height="56" />
-      <div>
-        <h2 id="tc">Transparencia Ciudadana</h2>
-        <p>Cada anuncio del tablón y del BOP de Sevilla, explicado en lenguaje claro y con copia del documento aunque se retire. Los plazos que siguen abiertos, el Pleno, los contratos, el presupuesto y las ordenanzas, artículo por artículo.</p>
-        <p><a class="button" href="https://transparencia.gines.city/">Entrar en transparencia.gines.city</a></p>
-      </div>
+    <section class="proyectos" aria-label="Proyectos">
+      <article class="feature" aria-labelledby="tc">
+        <img src="/logo.png" alt="" width="56" height="56" />
+        <div>
+          <h2 id="tc">Transparencia Ciudadana</h2>
+          <p>Cada anuncio del tablón y del BOP de Sevilla, explicado en lenguaje claro y con copia del documento aunque se retire. También los plazos abiertos, el Pleno, los contratos, el presupuesto y las ordenanzas.</p>
+          <ul class="atajos">
+            <li><a href="https://transparencia.gines.city/plazos">Plazos abiertos</a></li>
+            <li><a href="https://transparencia.gines.city/normativa">Ordenanzas</a></li>
+            <li><a href="https://transparencia.gines.city/pleno">Pleno</a></li>
+            <li><a href="https://transparencia.gines.city/contratos">Contratos</a></li>
+            <li><a href="https://transparencia.gines.city/presupuesto">Presupuesto</a></li>
+          </ul>
+          <p><a class="button" href="https://transparencia.gines.city/">Entrar en transparencia.gines.city</a></p>
+          <p class="nota">Resumen diario en Telegram: <a href="https://t.me/TransparenciaGines">@TransparenciaGines</a>.</p>
+        </div>
+      </article>
+
+      <article class="feature" aria-labelledby="cj">
+        <svg class="icono" viewBox="0 0 56 56" width="56" height="56" aria-hidden="true">
+          <rect width="56" height="56" rx="12" fill="currentColor" opacity="0.14" />
+          <path d="M28 12c-6.6 0-12 5.2-12 11.7C16 32.5 28 44 28 44s12-11.5 12-20.3C40 17.2 34.6 12 28 12Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+          <circle cx="28" cy="24" r="4.5" fill="currentColor" />
+        </svg>
+        <div>
+          <h2 id="cj">Callejero de Gines <span class="etiqueta">en pruebas</span></h2>
+          <p>Las calles, plazas, parques y edificios públicos en un mapa, y de dónde viene cada nombre, con su fuente. Si conoces la historia de alguno, puedes contarla desde su ficha.</p>
+          <ul class="atajos">
+            <li><a href="https://callejero.gines.city/cifras">La calle más empinada</a></li>
+            <li><a href="https://callejero.gines.city/?cat=parque">Parques</a></li>
+            <li><a href="https://callejero.gines.city/?cat=edificio">Edificios públicos</a></li>
+          </ul>
+          <p><a class="button" href="https://callejero.gines.city/">Entrar en callejero.gines.city</a></p>
+        </div>
+      </article>
     </section>
 
-    <section aria-labelledby="atajos">
-      <h2 id="atajos">Ir directamente a</h2>
-      <ul class="grid">
-        <li><a href="https://transparencia.gines.city/"><strong>Hoy</strong><span>Lo último que ha publicado el Ayuntamiento, explicado.</span></a></li>
-        <li><a href="https://transparencia.gines.city/plazos"><strong>Plazos abiertos</strong><span>Dónde todavía puedes presentar alegaciones o solicitudes.</span></a></li>
-        <li><a href="https://transparencia.gines.city/normativa"><strong>Ordenanzas</strong><span>Ruidos, limpieza, vados, IBI, tasas… con su texto completo.</span></a></li>
-        <li><a href="https://transparencia.gines.city/pleno"><strong>Pleno</strong><span>Qué se ha votado en cada sesión.</span></a></li>
-        <li><a href="https://transparencia.gines.city/junta-de-gobierno"><strong>Junta de Gobierno</strong><span>Los acuerdos de cada sesión.</span></a></li>
-        <li><a href="https://transparencia.gines.city/contratos"><strong>Contratos menores</strong><span>Qué se compra, a quién y quién lo firma.</span></a></li>
-        <li><a href="https://transparencia.gines.city/empresas/licitaciones"><strong>Licitaciones</strong><span>Concursos abiertos y adjudicados, con cuántas ofertas recibieron.</span></a></li>
-        <li><a href="https://transparencia.gines.city/presupuesto"><strong>Presupuesto</strong><span>En qué se gasta el dinero, año a año.</span></a></li>
-        <li><a href="https://transparencia.gines.city/subvenciones"><strong>Subvenciones</strong><span>Las que da y las que recibe el Ayuntamiento.</span></a></li>
-      </ul>
-    </section>
-
-    <section class="telegram" aria-labelledby="tg">
-      <h2 id="tg">Cada día, en Telegram</h2>
-      <p>Un resumen diario de lo que publica el Ayuntamiento, en el canal <a href="https://t.me/TransparenciaGines">@TransparenciaGines</a>.</p>
+    <section class="telegram" aria-labelledby="participa">
+      <h2 id="participa">¿Has visto un error o tienes una idea?</h2>
+      <p>Puedes avisar de un error o proponer algo en <a href="https://github.com/Gines-City">GitHub</a>, donde está el código abierto de Transparencia Ciudadana, para que cualquiera pueda comprobar de dónde sale cada dato. En el callejero, cada ficha tiene su propio formulario.</p>
     </section>
 
     <footer>
-      <p>gines.city es un proyecto vecinal e independiente: no es una web del Ayuntamiento de Gines. Toda la información sale de fuentes públicas y enlaza al documento oficial. El código es abierto: <a href="https://github.com/Gines-City/TransparenciaCiudadana">TransparenciaCiudadana en GitHub</a>.</p>
+      <p>gines.city es un proyecto vecinal e independiente: no es una web del Ayuntamiento de Gines.</p>
     </footer>
   </main>
 </body>
