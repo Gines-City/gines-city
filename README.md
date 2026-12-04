@@ -9,3 +9,5 @@ Estático, sin compilación: todo está en `public/`.
 - A mano, si hiciera falta: `npx wrangler deploy`.
 
 Prueba en local: `npx wrangler dev`.
+
+Licencia: AGPL-3.0-or-later, como [TransparenciaCiudadana](https://github.com/Gines-City/TransparenciaCiudadana). Ver `LICENSE`.
