@@ -4,7 +4,8 @@ Página de entrada de gines.city: qué es y enlaces a Transparencia Ciudadana (t
 
 Estático, sin compilación: todo está en `public/`.
 
-- Cloudflare Pages: directorio de salida `public`, sin comando de compilación.
-- Desplegado como Worker con recursos estáticos en el dominio gines.city: `npx wrangler deploy` (usa `wrangler.jsonc`).
+- Worker `gines-city` con recursos estáticos en el dominio gines.city (configuración en `wrangler.jsonc`).
+- Se despliega solo con Cloudflare Workers Builds: cada push a `main` ejecuta `npx wrangler deploy`; el resto de ramas suben una versión de prueba (`npx wrangler versions upload`) sin tocar la web.
+- A mano, si hiciera falta: `npx wrangler deploy`.
 
 Prueba en local: `npx wrangler dev`.
