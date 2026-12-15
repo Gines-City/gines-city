@@ -12,15 +12,21 @@
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://gines.city/logo.png" />
   <meta property="og:locale" content="es_ES" />
-  <meta name="theme-color" content="#1f6f5c" />
+  <meta name="theme-color" content="#0d1638" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500..800&family=Instrument+Sans:ital,wght@0,400..700;1,400&display=swap" />
   <link rel="stylesheet" href="/styles.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"gines.city","url":"https://gines.city/","inLanguage":"es","about":{"@type":"City","name":"Gines","containedInPlace":"Sevilla, España"},"hasPart":[{"@type":"WebSite","name":"Transparencia Ciudadana","url":"https://transparencia.gines.city/"},{"@type":"WebSite","name":"Callejero de Gines","url":"https://callejero.gines.city/"}]}</script>
 </head>
 <body>
+  <header class="barra">
+    <a class="marca" href="/" aria-label="gines.city: inicio"><img src="/logo.png" width="34" height="34" alt="" /><span><strong>gines.city</strong><small>Proyectos vecinales</small></span></a>
+  </header>
   <main class="page">
-    <header class="intro">
+    <header class="intro hero">
       <p class="eyebrow">gines.city</p>
       <h1>Gines, con datos abiertos</h1>
       <p class="lede">Proyectos hechos por vecinos para entender mejor el pueblo: qué decide el Ayuntamiento, por qué cada calle se llama como se llama y lo que vaya saliendo. Todo sale de fuentes públicas y enlaza al original.</p>
@@ -45,11 +51,7 @@
       </article>
 
       <article class="feature" aria-labelledby="cj">
-        <svg class="icono" viewBox="0 0 56 56" width="56" height="56" aria-hidden="true">
-          <rect width="56" height="56" rx="12" fill="currentColor" opacity="0.14" />
-          <path d="M28 12c-6.6 0-12 5.2-12 11.7C16 32.5 28 44 28 44s12-11.5 12-20.3C40 17.2 34.6 12 28 12Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
-          <circle cx="28" cy="24" r="4.5" fill="currentColor" />
-        </svg>
+        <img src="/callejero.png" alt="" width="56" height="56" />
         <div>
           <h2 id="cj">Callejero de Gines <span class="etiqueta">en pruebas</span></h2>
           <p>Las calles, plazas, parques y edificios públicos en un mapa, y de dónde viene cada nombre, con su fuente. Si conoces la historia de alguno, puedes contarla desde su ficha.</p>
@@ -63,7 +65,7 @@
       </article>
     </section>
 
-    <section class="telegram" aria-labelledby="participa">
+    <section class="participa" aria-labelledby="participa">
       <h2 id="participa">¿Has visto un error o tienes una idea?</h2>
       <p>Puedes avisar de un error o proponer algo en <a href="https://github.com/Gines-City">GitHub</a>, donde está el código abierto de Transparencia Ciudadana, para que cualquiera pueda comprobar de dónde sale cada dato. En el callejero, cada ficha tiene su propio formulario.</p>
     </section>

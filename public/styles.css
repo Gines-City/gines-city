@@ -1,32 +1,54 @@
+/* The design of transparencia.gines.city (its public/v2.css): palette "albero y azulejo", cobalt
+   from the tiles of Seville, the ochre of albero sand, teal and terracotta. Titles in Inter, text
+   in Instrument Sans. Light or dark follows the device (no scripts on this page). */
 :root {
   color-scheme: light dark;
-  --bg: #f5f2eb;
+  --bg: #eef1f8;
   --surface: #ffffff;
-  --line: #e4ded2;
-  --ink: #1e1b16;
-  --muted: #5d5850;
-  --accent: #1f6f5c;
-  --accent-strong: #0f4b3d;
-  --accent-soft: #e5efe8;
+  --line: #e0e5f0;
+  --ink: #111936;
+  --muted: #586180;
+  --accent: #2547d0;
+  --accent-strong: #1a34a3;
+  --accent-soft: #e7ecff;
+  --accent-bright: #4c6cf0;
   --on-accent: #ffffff;
-  --radius: 16px;
-  --shadow: 0 1px 2px rgba(29, 23, 15, 0.06), 0 8px 24px rgba(29, 23, 15, 0.06);
-  --font-body: "Lato", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "PT Sans", "Trebuchet MS", system-ui, sans-serif;
+  --side-bg: #0d1638;
+  --side-bg-2: #142057;
+  --side-muted: #7d89bb;
+  --cobalt: #2547d0;
+  --albero: #e19a0e;
+  --teal: #0b8f80;
+  --terracota: #cf4326;
+  --albero-soft: #fff1d2;
+  --albero-ink: #8a5600;
+  --radius: 18px;
+  --shadow: 0 1px 2px rgba(17, 25, 54, 0.05), 0 10px 30px -12px rgba(17, 25, 54, 0.16);
+  --font-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Inter", "Instrument Sans", system-ui, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #151411;
-    --surface: #1f1d19;
-    --line: #36322b;
-    --ink: #f1ede4;
-    --muted: #aaa398;
-    --accent: #5fbf9f;
-    --accent-strong: #8fd9bf;
-    --accent-soft: #1d3029;
-    --on-accent: #0f1a16;
-    --shadow: none;
+    --bg: #090e1f;
+    --surface: #111831;
+    --line: #232d52;
+    --ink: #e6eaf8;
+    --muted: #9ba5c8;
+    --accent: #7f98ff;
+    --accent-strong: #a9baff;
+    --accent-soft: #1b2554;
+    --accent-bright: #9aafff;
+    --on-accent: #0a1030;
+    --side-bg: #060a18;
+    --side-bg-2: #0c1330;
+    --cobalt: #7f98ff;
+    --albero: #f4bf47;
+    --teal: #3fd1be;
+    --terracota: #ff8e70;
+    --albero-soft: #33280d;
+    --albero-ink: #f2c66a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px -12px rgba(0, 0, 0, 0.6);
   }
 }
 
@@ -34,140 +56,189 @@
 
 body {
   margin: 0;
-  background: var(--bg);
+  background:
+    radial-gradient(900px 340px at 12% -120px, color-mix(in srgb, var(--cobalt) 13%, transparent), transparent 70%),
+    radial-gradient(700px 300px at 92% -100px, color-mix(in srgb, var(--albero) 15%, transparent), transparent 70%),
+    var(--bg);
+  background-repeat: no-repeat;
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 1.05rem;
   line-height: 1.6;
-}
-
-.page {
-  max-width: 880px;
-  margin: 0 auto;
-  padding: 40px 20px 56px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 h1, h2 {
   font-family: var(--font-display);
+  font-weight: 750;
+  letter-spacing: -0.015em;
   line-height: 1.2;
   margin: 0 0 12px;
 }
 
-h1 { font-size: clamp(2rem, 6vw, 2.9rem); }
-h2 { font-size: 1.35rem; }
+h1 { font-size: clamp(1.9rem, 1.3rem + 2.6vw, 3rem); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; }
+h2 { font-size: 1.3rem; }
 
-a { color: var(--accent-strong); }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--accent-strong); }
+:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 55%, transparent); outline-offset: 2px; border-radius: 8px; }
+
+/* ----- the navy bar, as the side menu of transparencia.gines.city ----- */
+.barra {
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  padding: 0 clamp(16px, 3vw, 36px);
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.05' stroke-width='1.2'%3E%3Cpath d='M24 4 44 24 24 44 4 24z'/%3E%3Ccircle cx='24' cy='24' r='7'/%3E%3Cpath d='M0 0h48v48H0z'/%3E%3C/g%3E%3C/svg%3E") left center / 48px 48px repeat-x,
+    linear-gradient(90deg, var(--side-bg) 0%, var(--side-bg-2) 100%);
+}
+.marca, .marca:hover { display: flex; align-items: center; gap: 11px; color: #fff; text-decoration: none; }
+.marca img { border-radius: 10px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 6px 16px -6px rgba(0, 0, 0, 0.5); }
+.marca span { display: flex; flex-direction: column; line-height: 1.15; }
+.marca strong { font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; }
+.marca small { font-size: 0.78rem; color: var(--side-muted); }
+
+.page {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 32px 20px 56px;
+}
 
 .eyebrow {
   margin: 0 0 8px;
+  font-size: 0.78rem;
   font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--accent);
-  letter-spacing: 0.02em;
 }
 
 .lede {
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   color: var(--muted);
   max-width: 60ch;
+  margin: 0;
 }
 
-section { margin-top: 36px; }
+/* ----- the banner, as the home page of transparencia.gines.city ----- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(24px, 4vw, 42px);
+  border-radius: 24px;
+  color: #fff;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.3'%3E%3Cpath d='M32 6 58 32 32 58 6 32z'/%3E%3Ccircle cx='32' cy='32' r='9'/%3E%3Cpath d='M32 0v6M32 58v6M0 32h6M58 32h6'/%3E%3C/g%3E%3C/svg%3E") right -20px center / 64px 64px,
+    radial-gradient(70% 120% at 100% 0%, rgba(240, 174, 31, 0.55), transparent 55%),
+    radial-gradient(60% 100% at 0% 100%, rgba(11, 143, 128, 0.45), transparent 60%),
+    linear-gradient(120deg, #1a2f9e 0%, #2547d0 45%, #5b3fd0 100%);
+  box-shadow: 0 20px 40px -24px rgba(37, 71, 208, 0.7);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(13, 22, 56, 0.35), transparent 70%);
+  pointer-events: none;
+}
+.hero > * { position: relative; z-index: 1; }
+.hero .eyebrow { color: #ffd877; }
+.hero h1 { color: #fff; text-shadow: 0 1px 2px rgba(10, 16, 52, 0.35), 0 4px 18px rgba(10, 16, 52, 0.45); }
+.hero .lede { color: rgba(255, 255, 255, 0.86); }
 
+section { margin-top: 28px; }
+
+/* ----- one card per project, with the coloured edge of the number cards ----- */
+.proyectos { display: grid; gap: 16px; }
 .feature {
+  position: relative;
+  overflow: hidden;
   display: flex;
   gap: 18px;
   align-items: flex-start;
-  padding: 24px;
+  margin: 0;
+  padding: 26px 24px 24px;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
-
-.feature img { border-radius: 12px; flex: none; }
+.feature::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, var(--cobalt), var(--teal));
+}
+.feature:nth-child(2)::before { background: linear-gradient(90deg, var(--albero), var(--terracota)); }
+.feature img { border-radius: 14px; flex: none; box-shadow: 0 6px 16px -8px rgba(17, 25, 54, 0.45); }
 .feature p { margin: 0 0 14px; }
+
+.etiqueta {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 7px;
+  background: var(--albero-soft);
+  color: var(--albero-ink);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.atajos { list-style: none; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.atajos a {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.atajos a:hover, .atajos a:focus-visible { background: var(--accent); color: var(--on-accent); }
 
 .button {
   display: inline-block;
   padding: 10px 18px;
-  border-radius: 999px;
-  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  background: linear-gradient(180deg, var(--accent-bright), var(--accent));
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 4px 12px -4px color-mix(in srgb, var(--accent) 60%, transparent);
   color: var(--on-accent);
-  font-weight: 700;
+  font-weight: 650;
   text-decoration: none;
 }
+.button:hover { background: var(--accent-strong); color: var(--on-accent); }
 
-.button:hover { background: var(--accent-strong); }
+.nota { color: var(--muted); font-size: 0.92rem; }
+.feature .nota { margin: 0; }
 
-.grid {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 12px;
-}
-
-.grid a {
-  display: block;
-  height: 100%;
-  padding: 16px 18px;
-  background: var(--surface);
-  border: 1px solid var(--line);
+.participa {
+  padding: 22px 24px;
   border-radius: var(--radius);
-  text-decoration: none;
-  color: var(--ink);
+  border: 1px solid color-mix(in srgb, var(--albero) 30%, transparent);
+  background:
+    radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--albero) 16%, transparent), transparent 60%),
+    var(--surface);
 }
-
-.grid a:hover, .grid a:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
-.grid strong { display: block; color: var(--accent-strong); font-family: var(--font-display); font-size: 1.1rem; }
-.grid span { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
-
-.telegram {
-  padding: 20px 24px;
-  border-radius: var(--radius);
-  background: var(--accent-soft);
-}
-
-.telegram p { margin: 0; }
+.participa p { margin: 0; }
 
 footer {
   margin-top: 40px;
   padding-top: 20px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
 }
 
 @media (max-width: 520px) {
   .feature { flex-direction: column; }
+  .hero { border-radius: 20px; }
 }
-
-/* ----- one card per project ----- */
-.proyectos { display: grid; gap: 16px; }
-.proyectos .feature { margin: 0; }
-.icono { flex: none; color: var(--accent); }
-.etiqueta {
-  display: inline-block;
-  vertical-align: middle;
-  margin-left: 6px;
-  padding: 1px 9px;
-  border: 1px solid var(--accent);
-  border-radius: 999px;
-  color: var(--accent-strong);
-  font-family: var(--font-body);
-  font-size: 0.78rem;
-  font-weight: 700;
-}
-.atajos { list-style: none; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.atajos a {
-  display: inline-block;
-  padding: 4px 12px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  text-decoration: none;
-  font-size: 0.95rem;
-}
-.atajos a:hover, .atajos a:focus-visible { border-color: var(--accent); background: var(--accent-soft); }
-.nota { color: var(--muted); font-size: 0.92rem; }
-.feature .nota { margin: 0; }
