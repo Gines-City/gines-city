@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>gines.city · Proyectos vecinales sobre Gines</title>
-  <meta name="description" content="Proyectos vecinales, independientes y de código abierto sobre Gines (Sevilla): lo que decide el Ayuntamiento, explicado, y el callejero con el origen de cada nombre." />
+  <meta name="description" content="Proyectos vecinales, independientes y de código abierto sobre Gines (Sevilla): lo que decide el Ayuntamiento, explicado, el callejero con el origen de cada nombre y quién vive en cada parte del pueblo." />
   <link rel="canonical" href="https://gines.city/" />
   <meta property="og:title" content="gines.city" />
-  <meta property="og:description" content="Proyectos vecinales sobre Gines: lo que decide el Ayuntamiento, explicado, y el callejero con el origen de cada nombre." />
+  <meta property="og:description" content="Proyectos vecinales sobre Gines: lo que decide el Ayuntamiento, explicado, el callejero con el origen de cada nombre y quién vive en cada parte del pueblo." />
   <meta property="og:url" content="https://gines.city/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://gines.city/logo.png" />
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500..800&family=Instrument+Sans:ital,wght@0,400..700;1,400&display=swap" />
   <link rel="stylesheet" href="/styles.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"gines.city","url":"https://gines.city/","inLanguage":"es","about":{"@type":"City","name":"Gines","containedInPlace":"Sevilla, España"},"hasPart":[{"@type":"WebSite","name":"Transparencia Ciudadana","url":"https://transparencia.gines.city/"},{"@type":"WebSite","name":"Callejero de Gines","url":"https://callejero.gines.city/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"gines.city","url":"https://gines.city/","inLanguage":"es","about":{"@type":"City","name":"Gines","containedInPlace":"Sevilla, España"},"hasPart":[{"@type":"WebSite","name":"Transparencia Ciudadana","url":"https://transparencia.gines.city/"},{"@type":"WebSite","name":"Callejero de Gines","url":"https://callejero.gines.city/"},{"@type":"WebSite","name":"Gente de Gines","url":"https://gentede.gines.city/"}]}</script>
 </head>
 <body>
   <header class="barra">
@@ -29,7 +29,7 @@
     <header class="intro hero">
       <p class="eyebrow">gines.city</p>
       <h1>Gines, con datos abiertos</h1>
-      <p class="lede">Proyectos hechos por vecinos para entender mejor el pueblo: qué decide el Ayuntamiento, por qué cada calle se llama como se llama y lo que vaya saliendo. Todo sale de fuentes públicas y enlaza al original.</p>
+      <p class="lede">Proyectos hechos por vecinos para entender mejor el pueblo: qué decide el Ayuntamiento, por qué cada calle se llama como se llama, quién vive en cada parte del pueblo y lo que vaya saliendo. Todo sale de fuentes públicas y enlaza al original.</p>
     </header>
 
     <section class="proyectos" aria-label="Proyectos">
@@ -51,9 +51,9 @@
       </article>
 
       <article class="feature" aria-labelledby="cj">
-        <img src="/callejero.png" alt="" width="56" height="56" />
+        <img src="/callejero.png?v=2" alt="" width="56" height="56" />
         <div>
-          <h2 id="cj">Callejero de Gines <span class="etiqueta">en pruebas</span></h2>
+          <h2 id="cj">Callejero de Gines</h2>
           <p>Las calles, plazas, parques y edificios públicos en un mapa, y de dónde viene cada nombre, con su fuente. Si conoces la historia de alguno, puedes contarla desde su ficha.</p>
           <ul class="atajos">
             <li><a href="https://callejero.gines.city/cifras">La calle más empinada</a></li>
@@ -63,11 +63,25 @@
           <p><a class="button" href="https://callejero.gines.city/">Entrar en callejero.gines.city</a></p>
         </div>
       </article>
+
+      <article class="feature" aria-labelledby="gt">
+        <img src="/gente.png" alt="" width="56" height="56" />
+        <div>
+          <h2 id="gt">Gente de Gines <span class="etiqueta">en pruebas</span></h2>
+          <p>Quién vive en cada parte del pueblo: renta, paro, estudios y edad en las 7 secciones censales de Gines, con datos del INE. Escribe tu calle y te dice en qué sección está y cómo se compara con el resto.</p>
+          <ul class="atajos">
+            <li><a href="https://gentede.gines.city/#mapa">Mapa de la renta</a></li>
+            <li><a href="https://gentede.gines.city/#comparar">Comparar secciones</a></li>
+            <li><a href="https://gentede.gines.city/#ingresos">De dónde viene el dinero</a></li>
+          </ul>
+          <p><a class="button" href="https://gentede.gines.city/">Entrar en gentede.gines.city</a></p>
+        </div>
+      </article>
     </section>
 
     <section class="participa" aria-labelledby="participa">
       <h2 id="participa">¿Has visto un error o tienes una idea?</h2>
-      <p>Puedes avisar de un error o proponer algo en <a href="https://github.com/Gines-City">GitHub</a>, donde está el código abierto de Transparencia Ciudadana, para que cualquiera pueda comprobar de dónde sale cada dato. En el callejero, cada ficha tiene su propio formulario.</p>
+      <p>Puedes avisar de un error o proponer algo en <a href="https://github.com/Gines-City">GitHub</a>, donde está el código abierto de los tres proyectos, para que cualquiera pueda comprobar de dónde sale cada dato. En el callejero, cada ficha tiene su propio formulario.</p>
     </section>
 
     <footer>
