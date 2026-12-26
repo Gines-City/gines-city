@@ -109,7 +109,7 @@ a:hover { color: var(--accent-strong); }
   padding: clamp(24px, 4vw, 42px) clamp(24px, 4vw, 42px) calc(12.5% + clamp(24px, 4vw, 42px));
   border-radius: 24px;
   color: #fff;
-  background: url("/azulejos.svg") bottom / 100% auto no-repeat, #2547d0;
+  background: url("/manzanas.svg") bottom / 100% auto no-repeat, #2547d0;
 }
 .hero .eyebrow { color: #f4bf47; }
 .hero h1 { color: #fff; }
