@@ -11,15 +11,10 @@
   --accent: #2547d0;
   --accent-strong: #1a34a3;
   --accent-soft: #e7ecff;
-  --accent-bright: #4c6cf0;
   --on-accent: #ffffff;
   --side-bg: #0d1638;
-  --side-bg-2: #142057;
   --side-muted: #7d89bb;
-  --cobalt: #2547d0;
   --albero: #e19a0e;
-  --teal: #0b8f80;
-  --terracota: #cf4326;
   --albero-soft: #fff1d2;
   --albero-ink: #8a5600;
   --radius: 18px;
@@ -38,14 +33,9 @@
     --accent: #7f98ff;
     --accent-strong: #a9baff;
     --accent-soft: #1b2554;
-    --accent-bright: #9aafff;
     --on-accent: #0a1030;
     --side-bg: #060a18;
-    --side-bg-2: #0c1330;
-    --cobalt: #7f98ff;
     --albero: #f4bf47;
-    --teal: #3fd1be;
-    --terracota: #ff8e70;
     --albero-soft: #33280d;
     --albero-ink: #f2c66a;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px -12px rgba(0, 0, 0, 0.6);
@@ -56,11 +46,7 @@
 
 body {
   margin: 0;
-  background:
-    radial-gradient(900px 340px at 12% -120px, color-mix(in srgb, var(--cobalt) 13%, transparent), transparent 70%),
-    radial-gradient(700px 300px at 92% -100px, color-mix(in srgb, var(--albero) 15%, transparent), transparent 70%),
-    var(--bg);
-  background-repeat: no-repeat;
+  background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 1.05rem;
@@ -90,12 +76,9 @@ a:hover { color: var(--accent-strong); }
   align-items: center;
   min-height: 64px;
   padding: 0 clamp(16px, 3vw, 36px);
-  background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.05' stroke-width='1.2'%3E%3Cpath d='M24 4 44 24 24 44 4 24z'/%3E%3Ccircle cx='24' cy='24' r='7'/%3E%3Cpath d='M0 0h48v48H0z'/%3E%3C/g%3E%3C/svg%3E") left center / 48px 48px repeat-x,
-    linear-gradient(90deg, var(--side-bg) 0%, var(--side-bg-2) 100%);
+  background: var(--side-bg);
 }
 .marca, .marca:hover { display: flex; align-items: center; gap: 11px; color: #fff; text-decoration: none; }
-.marca img { border-radius: 10px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 6px 16px -6px rgba(0, 0, 0, 0.5); }
 .marca span { display: flex; flex-direction: column; line-height: 1.15; }
 .marca strong { font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; }
 .marca small { font-size: 0.78rem; color: var(--side-muted); }
@@ -108,10 +91,8 @@ a:hover { color: var(--accent-strong); }
 
 .eyebrow {
   margin: 0 0 8px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 0.95rem;
+  font-weight: 600;
   color: var(--accent);
 }
 
@@ -124,33 +105,19 @@ a:hover { color: var(--accent-strong); }
 
 /* ----- the banner, as the home page of transparencia.gines.city ----- */
 .hero {
-  position: relative;
-  overflow: hidden;
-  padding: clamp(24px, 4vw, 42px);
+  /* The row of eight tiles at the foot is an eighth of the banner's width tall. */
+  padding: clamp(24px, 4vw, 42px) clamp(24px, 4vw, 42px) calc(12.5% + clamp(24px, 4vw, 42px));
   border-radius: 24px;
   color: #fff;
-  background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.3'%3E%3Cpath d='M32 6 58 32 32 58 6 32z'/%3E%3Ccircle cx='32' cy='32' r='9'/%3E%3Cpath d='M32 0v6M32 58v6M0 32h6M58 32h6'/%3E%3C/g%3E%3C/svg%3E") right -20px center / 64px 64px,
-    radial-gradient(70% 120% at 100% 0%, rgba(240, 174, 31, 0.55), transparent 55%),
-    radial-gradient(60% 100% at 0% 100%, rgba(11, 143, 128, 0.45), transparent 60%),
-    linear-gradient(120deg, #1a2f9e 0%, #2547d0 45%, #5b3fd0 100%);
-  box-shadow: 0 20px 40px -24px rgba(37, 71, 208, 0.7);
+  background: url("/azulejos.svg") bottom / 100% auto no-repeat, #2547d0;
 }
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(13, 22, 56, 0.35), transparent 70%);
-  pointer-events: none;
-}
-.hero > * { position: relative; z-index: 1; }
-.hero .eyebrow { color: #ffd877; }
-.hero h1 { color: #fff; text-shadow: 0 1px 2px rgba(10, 16, 52, 0.35), 0 4px 18px rgba(10, 16, 52, 0.45); }
-.hero .lede { color: rgba(255, 255, 255, 0.86); }
+.hero .eyebrow { color: #f4bf47; }
+.hero h1 { color: #fff; }
+.hero .lede { color: #fff; }
 
 section { margin-top: 28px; }
 
-/* ----- one card per project, with the coloured edge of the number cards ----- */
+/* ----- one card per project, with its logo and its colour ----- */
 .proyectos { display: grid; gap: 16px; }
 .feature {
   position: relative;
@@ -170,10 +137,11 @@ section { margin-top: 28px; }
   position: absolute;
   inset: 0 0 auto;
   height: 4px;
-  background: linear-gradient(90deg, var(--cobalt), var(--teal));
+  background: #08776b;
 }
-.feature:nth-child(2)::before { background: linear-gradient(90deg, var(--albero), var(--terracota)); }
-.feature img { border-radius: 14px; flex: none; box-shadow: 0 6px 16px -8px rgba(17, 25, 54, 0.45); }
+.feature:nth-child(2)::before { background: #2547d0; }
+.feature:nth-child(3)::before { background: #f4bf47; }
+.feature img { flex: none; }
 .feature p { margin: 0 0 14px; }
 
 .etiqueta {
@@ -209,8 +177,7 @@ section { margin-top: 28px; }
   padding: 10px 18px;
   border: 1px solid var(--accent);
   border-radius: 12px;
-  background: linear-gradient(180deg, var(--accent-bright), var(--accent));
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2) inset, 0 4px 12px -4px color-mix(in srgb, var(--accent) 60%, transparent);
+  background: var(--accent);
   color: var(--on-accent);
   font-weight: 650;
   text-decoration: none;
@@ -224,9 +191,7 @@ section { margin-top: 28px; }
   padding: 22px 24px;
   border-radius: var(--radius);
   border: 1px solid color-mix(in srgb, var(--albero) 30%, transparent);
-  background:
-    radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--albero) 16%, transparent), transparent 60%),
-    var(--surface);
+  background: var(--surface);
 }
 .participa p { margin: 0; }
 
